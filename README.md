@@ -6,7 +6,7 @@
 ![HTML5](https://shields.io)
 ![CSS3](https://shields.io)
 ![JavaScript](https://shields.io)
-[![Steam](https://shields.io)](https://steamcommunity.com/id/Zaifer_Official/)
+[![Steam](https://shields.io)](https://steamcommunity.com)
 
 ---
 
