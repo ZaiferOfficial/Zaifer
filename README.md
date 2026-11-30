@@ -2,11 +2,25 @@
 
 > Página web interactiva y minimalista con estética oscura diseñada como complemento y carta de presentación para mi perfil de **Steam**.
 
+[![Licencia](https://shields.io)](LICENSE)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+[![Steam](https://shields.io)](https://steamcommunity.com/id/Zaifer_Official/)
+
+---
+
+## 📸 Vista Previa
+
+![Vista previa de Zaifer](./assets/preview.png)
+
+---
+
 🌐 **Sitio en vivo:** [zaiferofficial.github.io/Zaifer](https://zaiferofficial.github.io/Zaifer/)
 
 ---
 
-## ✨ Características Principales
+##  Características Principales
 
 * **Pantalla de Entrada (*Click to Enter*):** Pantalla de bienvenida interactiva que desbloquea el contenido y activa la experiencia multimedia.
 * **Identidad Visual Oscura:** Diseño gótico y minimalista pensado para armonizar con el arte y la temática de mi perfil de Steam.
