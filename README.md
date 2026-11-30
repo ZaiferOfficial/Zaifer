@@ -2,14 +2,6 @@
 
 > Página web interactiva y minimalista con estética oscura diseñada como complemento y carta de presentación para mi perfil de **Steam**.
 
-<p>
-  <a href="LICENSE"><img src="https://shields.io" alt="Licencia"></a>
-  <img src="https://shields.io" alt="HTML5">
-  <img src="https://shields.io" alt="CSS3">
-  <img src="https://shields.io" alt="JavaScript">
-  <a href="https://steamcommunity.com"><img src="https://shields.io" alt="Steam"></a>
-</p>
-
 ---
 
 ## 📸 Vista Previa
